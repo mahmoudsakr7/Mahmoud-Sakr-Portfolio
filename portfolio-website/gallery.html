@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="fontawesome/css/fontawesome.min.css">
+    <link rel="stylesheet" href="fontawesome/css/brands.min.css">
+    <link rel="stylesheet" href="fontawesome/css/solid.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div
+        class="container-fluid cover py-5 d-flex flex-column justify-content-between img-fluid overflow-hidden shadow-lg">
+        <div class="py-5">
+            <h1 class="text-center text-white py-2 fw-bold"> I'am <span class="text-warning p-1 rounded-2">Mahmouod
+                    Sakr</span></h1>
+            <h2 class="text-center text-white py-2 fw-bold"> Frontend developer | graphic designer</h2>
+            <h2 class="text-center text-warning fw-semibold">The designer who codes</h2>
+        </div>
+        <div class="w-100 w-md-50 w-lg-25 text-center mx-auto">
+            <a href="https://github.com/mahmoudsakr7?tab=projects"
+                class="btn btn-warning btn-outline-dark rounded-5 text center">My Projects</a>
+        </div>
+    </div>
+    <div class="container text-center py-5">
+        <div>
+            <h1 class="text-warning fw-semibold py-2">WHO AM I ??</h1>
+            <p class="text-center text-white py-4">
+                I'm Mahmoud Sakr, a Front-End Web Developer and UI/UX Designer with a Bachelor's degree in Computer
+                Science
+                from Future Academy. </br> I specialize in HTML, CSS, JavaScript, and modern front-end frameworks like
+                React,
+                Tailwind CSS, and Bootstrap.</br> I have strong skills in graphic design, using tools like Figma,
+                Photoshop, and
+                Illustrator to craft intuitive and engaging user interfaces. </br> I’m passionate about creating
+                responsive,
+                user-centered digital experiences that merge clean code with creative design.
+            </p>
+            <button class="btn btn-warning"> show all my projects </button>
+        </div>
+        <div class="contianer py-5">
+            <h1 class="text-center text-warning fw-semibold py-2">My skills</h1>
+            <div class="row py-3">
+                <div class="col-3 rounded-3 ">
+                    <div class="card bg-primary">
+                        <div class="card-body">
+                            <img src="images/html.png" alt="image doesn't exists" class="img-fluid w-50">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-3 rounded-3 ">
+                    <div class="card bg-primary">
+                        <div class="card-body">
+                            <img src="images/css.png" alt="image doesn't exists" class="img-fluid w-50">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-3 rounded-3 ">
+                    <div class="card bg-primary">
+                        <div class="card-body">
+                            <img src="images/js.png" alt="image doesn't exists" class="img-fluid w-50">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-3 rounded-3 ">
+                    <div class="card bg-primary">
+                        <div class="card-body">
+                            <img src="images/bootstrap.png" alt="image doesn't exists" class="img-fluid w-50">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-3 rounded-3 ">
+                    <div class="card bg-primary">
+                        <div class="card-body">
+                            <img src="images/photoshop.png" alt="image doesn't exists" class="img-fluid w-50">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-3 rounded-3 ">
+                    <div class="card bg-primary">
+                        <div class="card-body">
+                            <img src="images/illustrator.png" alt="image doesn't exists" class="img-fluid w-50">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-3 rounded-3 ">
+                    <div class="card bg-primary">
+                        <div class="card-body">
+                            <img src="images/figma.png" alt="image doesn't exists" class="img-fluid w-50">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f2f2f2;
+            padding: 50px;
+        }
+
+        input,
+        button {
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        .weather {
+            margin-top: 30px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🌤️ Weather Forecast</h1>
+    <input type="text" id="cityInput" placeholder="Enter city name">
+    <button onclick="getWeather()">Get Weather</button>
+
+    <div class="weather" id="weatherResult"></div>
+
+    <script>
+        async function getWeather() {
+            const apiKey = '177e822e0f0431dd72c1f7df77e362e1'; // Replace with your API key
+            const city = document.getElementById('cityInput').value;
+            const url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}&units=metric`;
+
+            try {
+                const response = await fetch(url);
+                if (!response.ok) {
+                    throw new Error("City not found");
+                }
+
+                const data = await response.json();
+                const result = `
+          <h2>${data.name}, ${data.sys.country}</h2>
+          <p>🌡️ Temperature: ${data.main.temp}°C</p>
+          <p>☁️ Weather: ${data.weather[0].description}</p>
+          <p>💧 Humidity: ${data.main.humidity}%</p>
+        `;
+                document.getElementById('weatherResult').innerHTML = result;
+
+            } catch (error) {
+                document.getElementById('weatherResult').innerHTML = `<p style="color:red;">${error.message}</p>`;
+            }
+        }
+    </script>
+
+</body>
+
+</html> -->
